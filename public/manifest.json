@@ -1,0 +1,16 @@
+{
+  "name": "AnyPay",
+  "short_name": "AnyPay",
+  "description": "Pay with any token. Price in any currency. Get paid in USDC.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d1217",
+  "theme_color": "#0d1217",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
